@@ -1,10 +1,10 @@
 {
     "name": "QueueMonitoring",
     "description": "Prometheus export for QueuedTracking queue status",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "theme": false,
     "require": {
-        "matomo": "^4.0 || ^5.0"
+        "matomo": ">=4.0.0-b1,<6.0.0-b1"
     },
     "authors": [
         {
